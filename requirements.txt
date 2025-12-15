@@ -1,0 +1,28 @@
+# Core
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Crawling
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Embeddings & Vector DB
+openai==1.6.0
+chromadb==0.4.22
+tiktoken==0.5.2
+
+# Backend
+fastapi==0.109.0
+uvicorn[standard]==0.25.0
+
+# Frontend
+streamlit==1.29.0
+
+# Utilities
+tqdm==4.66.1
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3

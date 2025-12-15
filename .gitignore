@@ -1,0 +1,72 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Data (large files)
+data/raw/*.json
+data/raw/pdfs/
+data/processed/
+data/vectordb/
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/vectordb/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# Build
+dist/
+build/
+*.egg-info/
+```
+
+---
+
+### `data/raw/.gitkeep`
+```
+```
+(빈 파일 - 폴더 구조 유지용)
+
+---
+
+### `data/processed/.gitkeep`
+```
+```
+(빈 파일)
+
+---
+
+### `data/vectordb/.gitkeep`
+```
